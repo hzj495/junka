@@ -23,6 +23,8 @@ us1.junkatz.com#美国🐸高速-A
 us2.junkatz.com#美国🐸高速-A
 us3.junkatz.com#美国🐸高速-A
 us4.junkatz.com#美国🐸高速-A
+ru1.junkatz.com#俄罗斯🐸-A
+ru2.junkatz.com#俄罗斯🐸-A
 pl1.junkatz.com#波兰🐸-A
 pl2.junkatz.com#波兰🐸-A
 th1.junkatz.com#泰国🐸-A
